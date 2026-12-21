@@ -16,7 +16,7 @@ export default function DateRoller() {
       cur = a;
       es.forEach((e) => e.classList.toggle("on", e === a));
       [...a.dataset.d.replace(".", "")].forEach((n, i) => {
-        is[i].style.transitionDelay = i * 0.05 + "s";
+        is[i].style.transitionDelay = i * 0.03 + "s";
         is[i].style.transform = "translateY(-" + n + "em)";
       });
     };
