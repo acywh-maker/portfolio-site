@@ -38,3 +38,8 @@ figure{position:absolute;left:calc(var(--x)*1vw);top:calc(var(--y)*1svh);width:c
 /* Projects 제목 둘레 여백: PC는 위 문장과의 거리, 제목과 첫 프로젝트 사이를 넓혀요 */
 @media(min-width:801px){.hz{margin-top:24svh}}
 @media(max-width:800px){.pt{margin-bottom:48px}}
+/* 마우스를 올리면 다른 화면으로 바뀌는 그림 (서랍 ON AIR: 입장 화면 → 내 서랍) */
+.sw{position:relative}.sw img{display:block;filter:grayscale(1) contrast(.9);transition:filter .75s cubic-bezier(.65,.05,0,1),opacity .5s ease}
+.sw .hv{position:absolute;inset:0;height:100%;object-fit:cover;opacity:0}
+figure:hover .sw img{filter:none}figure:hover .sw .hv{opacity:1}
+@media (prefers-reduced-motion:reduce){.sw img{transition:none}}

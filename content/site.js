@@ -48,7 +48,7 @@ export const site = {
         ],
         text: "소상공인의 숏폼 광고에 광고 티 나지 않는 훅을 붙여 주는 서비스",
       },
-      { title: "서랍 ON AIR", x: 130, y: 58, w: 22, image: "/img/seorap-on-air.png", alt: "서랍 ON AIR 화면" },
+      { title: "서랍 ON AIR", x: 130, y: 58, w: 22, image: "/img/seorap-on-air.png", hoverImage: "/img/seorap-pc.webp", alt: "서랍 ON AIR 입장 화면. 마우스를 올리면 테이프가 꽂힌 내 서랍 화면이 보여요" },
       { title: "시간 에너지", x: 157, y: 12, w: 28, image: "/img/time-energy.png", alt: "시간 에너지 화면" },
       { title: "Gmacro", x: 136, y: 14, w: 11, image: "/img/gmacro.png", alt: "Gmacro 화면" },
       {
@@ -149,7 +149,7 @@ export const site = {
     },
     {
       slug: "seorap", title: "서랍 ON AIR", kind: "웹앱, 개인용",
-      card: { image: "/img/c-seorap.webp", alt: "카세트테이프 두 개 그림", summary: "노션에 모아 둔 노래를 카세트테이프처럼 서랍에서 꺼내 듣는 음악 플레이어", note: "노션에서는 곡이 끝나도 다음 곡으로 넘어가지 않고, 폰 잠금 화면에서 조작할 수 없었어요." },
+      card: { image: "/img/c-seorap.webp", alt: "서랍 ON AIR의 테이프 목록 화면과 테이프 안 곡 목록 화면", summary: "노션에 모아 둔 노래를 카세트테이프처럼 서랍에서 꺼내 듣는 음악 플레이어", note: "노션에서는 곡이 끝나도 다음 곡으로 넘어가지 않고, 폰 잠금 화면에서 조작할 수 없었어요." },
     },
     {
       slug: "time", title: "시간 에너지", kind: "웹앱, 개인용",
@@ -157,11 +157,11 @@ export const site = {
     },
     {
       slug: "routine", title: "돋이루틴", kind: "웹앱, 개인용",
-      card: { image: "/img/c-routine.webp", alt: "조각으로 나뉜 타이머 그림", light: true, summary: "단계별 타이머로 실제 걸린 시간을 기록하는 루틴 앱", note: "기록이 쌓이면 단계마다 걸리는 시간을 보여 주고, 계획한 시간을 고치자고 제안해요." },
+      card: { image: "/img/c-routine.webp", alt: "돋이루틴 홈 화면과 단계별 타이머 실행 화면", summary: "단계별 타이머로 실제 걸린 시간을 기록하는 루틴 앱", note: "기록이 쌓이면 단계마다 걸리는 시간을 보여 주고, 계획한 시간을 고치자고 제안해요." },
     },
     {
       slug: "widget", title: "위젯", kind: "아이패드 위젯, 개인용",
-      card: { image: "/img/c-widget.webp", alt: "폰 화면에 칸이 모인 그림", light: true, summary: "루틴, 주간 설계, 노션 할 일을 한 화면에 모은 위젯", note: "앱을 하나씩 켜지 않고 오늘 할 일을 보려고 만들었어요." },
+      card: { image: "/img/c-widget.webp", alt: "돋이루틴, 주간설계, 노션 일정 세 앱이 위젯 하나로 모이는 그림", light: true, summary: "루틴, 주간 설계, 노션 할 일을 한 화면에 모은 위젯", note: "앱을 하나씩 켜지 않고 오늘 할 일을 보려고 만들었어요." },
     },
     {
       slug: "peek", title: "기웃", kind: "로컬 서비스, 개인용",

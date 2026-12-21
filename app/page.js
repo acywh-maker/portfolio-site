@@ -24,6 +24,14 @@ function Figure({ f }) {
     );
   } else if (f.placeholder) {
     pic = <div className="bx q">{f.placeholder}</div>;
+  } else if (f.hoverImage) {
+    // 평소엔 image, 마우스를 올리면 hoverImage 로 바뀌어요
+    pic = (
+      <div className="sw">
+        <img src={asset(f.image)} alt={f.alt} />
+        <img className="hv" src={asset(f.hoverImage)} alt="" aria-hidden="true" />
+      </div>
+    );
   } else if (f.imageMobile) {
     pic = (
       <picture>
