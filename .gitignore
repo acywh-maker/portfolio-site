@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+.env*
+.tmp
+.judgment-log/
+
+# 내 컴퓨터에서만 쓰는 것 (GitHub에 올리지 않음)
+.claude/
+HANDOFF.md
+prompts/판단로그_설치.md
+.vercel
