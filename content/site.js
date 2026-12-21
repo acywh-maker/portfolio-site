@@ -32,7 +32,7 @@ export const site = {
     figures: [
       {
         title: "완결각",
-        big: true, x: 4, y: 11, w: 46,
+        big: true, x: 4, y: 16, w: 46,
         image: "/img/wangyeol-wide.webp",
         imageMobile: "/img/wangyeol-tall.webp",
         alt: "쌓아둔 자료가, 기다려지는 다음 화로. 완결각",

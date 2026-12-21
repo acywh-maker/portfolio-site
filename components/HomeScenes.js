@@ -64,7 +64,12 @@ export default function HomeScenes() {
     const wd = [...document.querySelectorAll(".wd")], cp = document.querySelectorAll(".cap");
     const sm = (p, a, b) => { p = cl((p - a) / (b - a)); return p * p * (3 - 2 * p); };
     let sp = 0;
-    if (!still) R.classList.add("mv");
+    // 스크롤 연출을 켤 때 '숨기기' 움직임이 재생되지 않게, 첫 화면이 그려질 때까지만 움직임을 꺼 둬요.
+    if (!still) {
+      R.classList.add("mv", "mv0");
+      void R.offsetWidth;
+      requestAnimationFrame(() => requestAnimationFrame(() => R.classList.remove("mv0")));
+    }
 
     function scene() {
       const p = cl(scrollY / Math.max(1, st.offsetHeight - innerHeight));
@@ -175,7 +180,7 @@ export default function HomeScenes() {
     return () => {
       alive = false;
       offs.forEach((off) => off());
-      R.classList.remove("mv", "still", "onp");
+      R.classList.remove("mv", "mv0", "still", "onp");
     };
   }, []);
   return null;
