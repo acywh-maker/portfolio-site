@@ -96,3 +96,5 @@ h1{font-size:15vw;overflow-wrap:anywhere}
 /* 본문 영상 (시연 영상) */
 .md .vd{margin:8px 0 0}.md .vd video{display:block;width:100%;height:auto;background:var(--card);border-radius:6px}
 .md .vd figcaption{margin-top:12px;font-size:14px;color:var(--m)}
+/* 왼쪽 목차가 화면보다 길 때: 스크롤은 되지만 막대는 감춰요 (목차가 지금 읽는 칸을 따라 저절로 움직여요) */
+.sd{scrollbar-width:none}.sd::-webkit-scrollbar{display:none}
