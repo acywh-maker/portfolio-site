@@ -93,3 +93,6 @@ h1{font-size:15vw;overflow-wrap:anywhere}
 /* 3칸 이상인 표는 첫 칸을 붙여 두고 나머지를 밀어요 */
 .md table:has(th:nth-child(3)) :is(th,td):first-child{position:sticky;left:0;z-index:1;background:var(--w)}
 }
+/* 본문 영상 (시연 영상) */
+.md .vd{margin:8px 0 0}.md .vd video{display:block;width:100%;height:auto;background:var(--card);border-radius:6px}
+.md .vd figcaption{margin-top:12px;font-size:14px;color:var(--m)}

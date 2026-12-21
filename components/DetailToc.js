@@ -14,6 +14,8 @@ export default function DetailToc({ fallbackLabel }) {
     if (!tc || !sd) return;
     const mq = matchMedia("(prefers-reduced-motion: reduce)");
     const beh = () => (mq.matches ? "auto" : "smooth");
+    // 움직임 줄이기를 켠 사람에게는 본문 영상을 저절로 재생하지 않아요 (재생 버튼으로 볼 수 있어요)
+    if (mq.matches) document.querySelectorAll(".md video[autoplay]").forEach((v) => { v.autoplay = false; v.pause(); });
     const ls = [...tc.querySelectorAll("a")];
     const ss = ls.map((a) => document.getElementById(decodeURIComponent(a.hash.slice(1))));
     let k = -1;
