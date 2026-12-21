@@ -25,7 +25,7 @@
 | **프론트엔드 UI · 썸네일** | `frontend/src/ui/screens/*`, `libraries/media-tools/ad_thumbnail_builder.py` | `DESIGN.md`, `Flow.stories.tsx`, `thumbnail_ssot.json`, `thumbnail_service.py` | `#1A1A1A` 다크/라이트 톤, 8단계 흐름, 훅 첫 문구 기반 썸네일 2줄 추출(PR #34), 1:1 안전영역(`y=420..1500`) 및 `serif-outline` 오판정 수정 |
 | **백엔드 · 인증 · 결제 · QA** | `backend/app/*`, `tests/e2e_scripts/*`, `.github/workflows/*` | `contracts/api-spec.md`, `openapi.json` → Orval, `tests/E2E_TEST_PLAN.md` | Google One Tap + HttpOnly JWT, Paddle Sandbox 웹훅 검증, 크레딧 사전 차감/실패 환불, R2 SQLite 영속화, SSRF 차단, GCP WIF 키리스 인증 |
 
-## 수치로 확인 (개선 전후 비교)
+## 개선 전후 수치
 
 동일 제품(`"초강력 방수 테이프"`) 스테이징 실측(`api_usage_events` + `ffprobe`/`ffmpeg`) 기준:
 
@@ -43,7 +43,7 @@
 - **실행기**: `tests/e2e_scripts/run_live_track_a_diversity.py` · **대시보드 기록**: `E2E-P09` (`tests/E2E_TEST_PLAN.md`) · 풀 영상 4편: `13a` · `13b` · `13c` · `13d`
 - **검증 결과**: 7종 이종 제품 + Round 2 `"더 뽑기"` 중복 제거(총 8케이스)에서 **활성 템플릿 6/6 전수 히트**, 기대 매칭 **6/6 (100.0%)**, 0–10s 스포일러 **0건**, `V_det` 1-pass **8/8 (100.0%)**, 4종 풀 렌더(`1080×1920`, `-14.0~-14.2 LUFS`) 평균 사이클 원가 **`$0.067511`** (전체 스위트 `$0.426585`) 달성.
 
-## 안정성 · 보안 방어 요약
+## 안정성과 보안
 
 - **SSRF 방어** (`backend/app/product_enrichment.py`): `is_safe_public_url()`로 `http`/`https` 외 스킴 및 `localhost`·사설/내부 IP 대역 접속 차단.
 - **업로드 미디어 무결성** (`backend/app/upload_service.py`): Presigned URL 발급 + `ffprobe` 기반 `100MB` 용량 / `5~90초` 길이 / 실제 비디오 스트림 검사(확장자 위장 `.mp4` 차단).
@@ -51,7 +51,7 @@
 - **서버리스 영속화 & 7일 만료** (`backend/app/db_persistence.py`, `retention.py`): Cloud Run 재시작 시 R2 `_state/napda_jobs.db` 자동 복원/백업, TTL 7일 만료 정리(`410`).
 - **시크릿 격리**: 모든 키는 `.env`(Git 제외) 또는 GCP Secret Manager·OIDC WIF로 관리하며 저장소에는 `.env.example` 키 이름만 유지.
 
-## 로컬 개발 · 실행 · 검증 방법
+## 설치와 실행
 
 ### 사전 준비
 

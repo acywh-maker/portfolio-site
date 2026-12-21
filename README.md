@@ -2,7 +2,8 @@
 
 > 데이터와 사람, 두 가지로 콘텐츠를 보는 마케터
 
-- 사이트: `[배포 주소]`
+- 사이트: https://data-and-people.vercel.app
+- 저장소: https://github.com/acywh-maker/portfolio-site
 - 케이스: 완결각(1차, 개인) · 냅다 NAPDA(2차, 팀) · 최종 프로젝트(4차, 준비 중)
 
 ## 어떻게 만들었나

@@ -1,18 +1,95 @@
-body{padding-bottom:140px}
+/* 프로젝트 하위 페이지 (시안 B: 왼쪽 고정 목차 + 오른쪽 본문). 지금 읽는 칸만 핑크.
+   색은 모두 app/globals.css 변수예요. mask-image 의 #000 은 보이는 색이 아니라 투명도 값이에요. */
 
 .hd{position:fixed;z-index:60;inset:0 0 auto;display:flex;justify-content:flex-end;padding:16px;pointer-events:none}.hd>*{pointer-events:auto}.mn{display:flex;gap:6px}.mn a{background:var(--w);color:var(--d);font-weight:700;border-radius:7px;padding:10px 15px;line-height:1.2}.mn a.on{background:var(--l);color:var(--w)}
-.pt{padding:max(84px,9svh) 24px 0}h1{font-size:min(9vw,120px);font-weight:850;letter-spacing:-.065em;line-height:1;margin-left:-.03em}
-.ig{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin:40px 0 80px}.kd{color:var(--m);font-size:15px}.kd span{display:block}
-.in blockquote{margin:0;font-size:22px;font-weight:600;letter-spacing:-.02em;line-height:1.45;max-width:30em}.in strong{font-weight:700}.in>*+*{margin-top:14px}.in p{font-size:17px}.in blockquote p{font-size:inherit}.in ul{color:var(--m);font-size:15px}
-.rs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;border-top:1px solid var(--line);padding:34px 24px 52px}.rs h2{font-size:24px;font-weight:700;letter-spacing:-.03em;line-height:1.3}
-.md{min-width:0;font-size:16px;line-height:1.75}.md>*+*{margin-top:16px}.md h3{font-size:18px;font-weight:700;margin-top:32px}.md h3:first-child{margin-top:0}
-.md ul,.md ol{padding-left:1.2em}.md ul{list-style:disc}.md li+li{margin-top:6px}.md li::marker{color:var(--m)}.md li.todo{list-style:"☐  "}
-.md strong{font-weight:700}.md a,.in a{text-decoration:underline;text-underline-offset:3px;word-break:break-all}.md a:hover,.in a:hover{color:var(--l)}
-.md code,.in code{font:13.5px/1.6 ui-monospace,SFMono-Regular,Consolas,monospace;background:var(--card);border-radius:4px;padding:1px 5px;overflow-wrap:anywhere}
+h1{font-size:min(9vw,120px);font-weight:850;letter-spacing:-.065em;line-height:1;margin-left:-.03em}
+h4{margin:0;font-weight:400}
+
+/* 본문 글 */
+.md{min-width:0;font-size:16px;line-height:1.75}.md>*+*{margin-top:16px}.md h3{font-size:18px;font-weight:700;margin-top:40px}.md h3:first-child{margin-top:0}
+.md ul,.md ol{padding-left:1.2em}.md ul{list-style:disc}.md ol{list-style:decimal}.md li+li{margin-top:6px}.md li::marker{color:var(--m)}.md li.todo{list-style:"☐  "}
+.md strong{font-weight:700}
+.md a,.in a{text-decoration:underline;text-underline-offset:3px;word-break:break-all}
+.md code,.in code{font:13.5px/1.6 var(--mono);background:var(--card);border-radius:4px;padding:1px 5px;overflow-wrap:anywhere}
 .md pre{background:var(--card);border-radius:7px;padding:16px 18px;overflow-x:auto}.md pre code{background:none;padding:0;font-size:13px;white-space:pre}
-.md blockquote{margin-left:0;padding-left:14px;border-left:2px solid var(--line);color:var(--m)}
-.tb{overflow-x:auto}.md table{border-collapse:collapse;font-size:14px;line-height:1.55;min-width:100%}.md th{text-align:left;font-weight:700;color:var(--m)}.md th,.md td{border-bottom:1px solid var(--line);padding:9px 14px 9px 0;vertical-align:top}.md td.n{text-align:right;white-space:nowrap}.md td code{overflow-wrap:normal}.md td{min-width:7em}
+.md blockquote{margin:0;padding-left:14px;border-left:2px solid var(--line);color:var(--m)}
+.tb{overflow-x:auto}.md table{border-collapse:collapse;font-size:14px;line-height:1.55;min-width:100%}.md th{text-align:left;font-weight:700;color:var(--m)}.md th,.md td{border-bottom:1px solid var(--line);padding:9px 14px 9px 0;vertical-align:top}.md td{min-width:7em}.md td.n{text-align:right;white-space:nowrap}.md td code{overflow-wrap:normal}
+
+/* 링크 칸 */
+.md .lk{list-style:none;padding:0;border-top:1px solid var(--line)}.md .lk li{margin:0}
+.lk a,.lk li>span{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px;border-bottom:1px solid var(--line);font-size:18px;font-weight:700;letter-spacing:-.02em;text-decoration:none;word-break:keep-all;transition:color .3s}
+.lk li>span{justify-content:flex-start;color:var(--m)}
+.lk small{color:var(--m);font-size:14px;font-weight:400;letter-spacing:0;margin-left:8px;margin-right:auto;overflow-wrap:anywhere}
+.lk svg{width:20px;flex:none;transition:transform .5s var(--e)}
+
+/* 아래 되돌아가기 · 다음 프로젝트 */
+.bk{display:flex;align-items:center;gap:8px;min-height:44px;width:max-content;color:var(--m);font-size:15px;font-weight:700;margin:120px 24px 12px;transition:color .3s}.bk svg{width:18px}
 .nx{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding:34px 24px 44px;font-size:min(9vw,120px);font-weight:850;letter-spacing:-.065em;line-height:1;transition:background .35s,color .35s;outline-offset:-4px}.nx small{display:block;font-size:15px;font-weight:700;letter-spacing:0;color:var(--m);margin-bottom:14px;transition:color .35s}.nx svg{width:.6em;flex:none;transition:transform .6s var(--e)}
-@media(hover:hover){.nx:hover{background:var(--l);color:var(--w)}.nx:hover small{color:var(--w)}.nx:hover svg{transform:translateX(12px)}}
-body{padding-bottom:0}
-@media(max-width:800px){.mn a{padding:8px 12px;font-size:14px}.hd{padding:16px 14px}.pt{padding:96px 20px 0}h1{font-size:15vw}.ig{grid-template-columns:minmax(0,1fr);gap:16px;margin:24px 0 56px}.in blockquote{font-size:19px}.rs{grid-template-columns:minmax(0,1fr);gap:16px;padding:28px 20px 40px}.rs h2{font-size:21px}.md{font-size:15px}.nx{font-size:12vw;padding:28px 20px 34px}}
+
+/* 틀: 제목 → 왼쪽 단(정보 목록, 목차, 다음) + 오른쪽 단(소개, 칸들) */
+.b{padding:0 24px}
+.bt{padding-top:max(84px,9svh)}
+.bg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px;margin-top:56px;border-top:1px solid var(--line)}
+.sd{position:sticky;top:84px;align-self:start;padding-top:24px}
+.mt div{display:grid;grid-template-columns:76px minmax(0,1fr);gap:12px;padding:6px 0;font-size:14px;line-height:1.55}.mt dt{color:var(--m)}.mt .mr dd{font-weight:700}
+.toc{position:relative;margin-top:40px}.toc ol{list-style:none;margin:0;padding:0}
+.toc a{display:flex;align-items:baseline;gap:12px;min-height:44px;padding:5px 0;font-size:22px;font-weight:700;letter-spacing:-.03em;line-height:1.3;color:var(--m);transition:color .3s}.toc a .no{flex:none;width:24px;font-size:13px;letter-spacing:0}.toc a.on{color:var(--l)}
+.toc a.on .tl{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+.toc code{font:inherit}
+.sn{display:flex;align-items:center;gap:10px;min-height:44px;margin-top:36px;font-size:15px;font-weight:700;color:var(--m);transition:color .3s}.sn b{color:var(--d);font-weight:700;transition:color .3s}.sn svg{width:18px;flex:none}
+.mc{min-width:0;padding-top:24px}
+.op{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start;padding-bottom:72px}
+.op .in{font-size:clamp(19px,1.6vw,23px);font-weight:600;letter-spacing:-.02em;line-height:1.5}.op .in>*+*{margin-top:14px}.op .in strong{font-weight:700}
+.op .in ul{list-style:disc;padding-left:1.2em;color:var(--m);font-size:15px;font-weight:400;letter-spacing:0;line-height:1.65}.op .in li+li{margin-top:4px}
+.op .in blockquote{margin:0}
+.op img{aspect-ratio:4/5;object-fit:cover;background:var(--card)}
+.op.noimg{grid-template-columns:minmax(0,1fr)}.op.noimg .in{max-width:30em}
+.bs{border-top:1px solid var(--line);padding:40px 0 80px;scroll-margin-top:84px}.bs>h2{font-size:clamp(28px,2.6vw,40px);font-weight:700;letter-spacing:-.04em;line-height:1.2;margin-bottom:28px}.bs>h2 small{display:block;font-size:14px;letter-spacing:0;color:var(--m);margin-bottom:10px}
+.bs>h2:focus{outline:none}.bs>h2:focus-visible{outline:2px solid;outline-offset:4px}
+/* 글은 800px까지, 표·코드는 단 전체 폭 */
+.bs .md>:not(.tb,pre,figure){max-width:800px}
+
+/* 상태: 누름 · 포커스 · 호버. 핑크는 '누를 수 있다 / 지금 여기'에만 */
+a{-webkit-tap-highlight-color:transparent}
+.md a:active,.toc a:active,.sn:active,.sn:active b,.bk:active,.lk a:active{color:var(--l)}
+.nx:active,.nx:focus-visible{background:var(--l);color:var(--w)}.nx:active small,.nx:focus-visible small{color:var(--w)}.nx:focus-visible{outline-color:var(--w)}
+@media(hover:hover){
+.md a:hover,.in a:hover{color:var(--l)}
+.toc a:not(.on):hover{color:var(--d)}.sn:hover,.sn:hover b{color:var(--l)}
+.lk a:hover,.bk:hover{color:var(--l)}.lk a:hover svg{transform:translate(3px,-3px)}
+.nx:hover{background:var(--l);color:var(--w)}.nx:hover small{color:var(--w)}.nx:hover svg{transform:translateX(12px)}
+}
+
+/* 옆으로 넘치는 표·코드·목차 바: 더 있는 쪽 끝을 흐리게 (DetailToc.js 가 fl/fr 을 붙여요) */
+.tb,.md pre{-webkit-mask-image:linear-gradient(90deg,transparent,#000 var(--fl,0px),#000 calc(100% - var(--fr,0px)),transparent);mask-image:linear-gradient(90deg,transparent,#000 var(--fl,0px),#000 calc(100% - var(--fr,0px)),transparent)}
+.fl{--fl:24px}.fr{--fr:40px}
+.tb:focus-visible,.md pre:focus-visible{-webkit-mask-image:none;mask-image:none;outline-offset:2px}
+
+/* 넓은 화면: 목차가 길면 왼쪽 단 안에서만 스크롤 */
+@media(min-width:801px){
+.sd{max-height:calc(100svh - 84px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;padding:24px 6px;margin:0 -6px}
+.toc .tl{min-width:0;overflow-wrap:anywhere}
+.toc.many a{font-size:18px}
+}
+
+/* 휴대폰: 목차는 위에 붙는 가로 바 */
+@media(max-width:800px){
+.hd{padding:16px 14px}.mn a{padding:8px 12px;font-size:14px}
+h1{font-size:15vw;overflow-wrap:anywhere}
+.md{font-size:15px}.lk a,.lk li>span{font-size:16px}
+.bk{margin:80px 20px 8px}.nx{font-size:12vw;padding:28px 20px 34px}
+.b{padding:0 20px}.bt{padding-top:96px}
+.bg{display:block;margin-top:28px;border-top:0}.sd{display:contents}
+.mt{margin-bottom:8px}
+.tw{position:sticky;top:0;z-index:50;background:var(--w);margin:0 -20px;padding-top:56px;border-bottom:1px solid var(--line)}
+.toc{margin:0;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 var(--fl,0px),#000 calc(100% - var(--fr,0px)),transparent);mask-image:linear-gradient(90deg,transparent,#000 var(--fl,0px),#000 calc(100% - var(--fr,0px)),transparent)}.toc::-webkit-scrollbar{display:none}
+.toc:focus-within{-webkit-mask-image:none;mask-image:none}
+.toc ol{display:flex;gap:2px;width:max-content;padding:0 14px}
+.toc a{min-height:48px;padding:0 8px;align-items:center;font-size:15px;white-space:nowrap;gap:6px}.toc a .no{width:auto;font-size:12px}.toc a:focus-visible{outline-offset:-4px}
+.toc .tl{max-width:14em;overflow:hidden;text-overflow:ellipsis}
+.sn{display:none}
+.mc{padding-top:0}.op{grid-template-columns:minmax(0,1fr);gap:20px;padding:28px 0 48px}
+.bs{padding:28px 0 56px;scroll-margin-top:112px}.bs>h2{font-size:26px;margin-bottom:20px}
+/* 3칸 이상인 표는 첫 칸을 붙여 두고 나머지를 밀어요 */
+.md table:has(th:nth-child(3)) :is(th,td):first-child{position:sticky;left:0;z-index:1;background:var(--w)}
+}

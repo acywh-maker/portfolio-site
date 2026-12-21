@@ -58,4 +58,5 @@
 
 - 서비스: [wangyeol-gak.vercel.app](https://wangyeol-gak.vercel.app/)
 - GitHub: `[확인 필요]`
+- README: [사이트에서 보기](/projects/wangyeol/readme/)
 - 시연 영상: `[확인 필요]`

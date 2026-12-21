@@ -62,5 +62,7 @@
 ## 6. 링크
 
 - 브랜드 계정: 인스타그램 @napda.official
-- 서비스 · GitHub: `[확인 필요]`
+- 서비스: [napda.vercel.app](https://napda.vercel.app)
+- GitHub: [muzuksazo/nepda.official](https://github.com/muzuksazo/nepda.official)
+- README: [사이트에서 보기](/projects/napda/readme/)
 - 발표 자료 · 시연 영상: `[확인 필요]`

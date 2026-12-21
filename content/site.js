@@ -124,11 +124,11 @@ export const site = {
   // card 는 목록 카드에 보이는 글이에요. light 는 밝은 그림이라 제목을 검정으로 쓰는 카드예요.
   pages: [
     {
-      slug: "wangyeol", title: "완결각", kind: "1차, 개인 프로젝트", period: "2026.10.28–11.02",
+      slug: "wangyeol", case: "wangyeol-gak", title: "완결각", kind: "1차, 개인 프로젝트", period: "2026.10.28–11.02",
       card: { image: "/img/c-wangyeol.webp", alt: "웹소설처럼 떠오르는 회차 카드들", summary: "저장만 하고 안 보는 자료를 웹소설처럼 하루 한 화씩 연재해 주는 습관 서비스", note: "동기 23명 중 15명이 안 본 자료 20개 넘음" },
     },
     {
-      slug: "napda", title: "냅다 NAPDA", kind: "2차, 팀 프로젝트", period: "2026.11.11–12.01",
+      slug: "napda", case: "napda", title: "냅다 NAPDA", kind: "2차, 팀 프로젝트", period: "2026.11.11–12.01",
       card: { image: "/img/c-napda.webp", alt: "폰 화면 속에서 두 팔을 든 냅다곰", light: true, summary: "소상공인의 숏폼 광고에 광고 티 나지 않는 훅을 붙여 주는 서비스", note: "설문 12명 중 8명이 광고 숏폼을 3초 안에 넘김" },
     },
     { slug: "naru", title: "나루", kind: "멋쟁이사자처럼 AI 바이브톤, 5인", period: "2026.09.03" },
@@ -186,8 +186,21 @@ export const site = {
   // 하위 페이지 맨 아래 큰 링크
   nextLink: {
     label: "다음 프로젝트",
-    lastLabel: "모든 프로젝트",
+    lastLabel: "프로젝트 목록",
     lastTitle: "Projects",
+  },
+
+  // 프로젝트 하위 페이지 틀(왼쪽 목차 + 오른쪽 본문)에 보이는 글
+  detail: {
+    tocLabel: "목차",
+    nextPrefix: "다음",
+    back: "프로젝트 목록",
+    meta: { kind: "종류", period: "기간", people: "인원", role: "내 역할", result: "결과", tools: "도구" },
+    table: "표",
+    code: "코드",
+    newWindow: "(새 창)",
+    noLink: "링크 준비 중",
+    readmeTitle: "README",
   },
 
   // 소개 (/about): 질문을 누르면 핑크 얼굴이 대답해요.

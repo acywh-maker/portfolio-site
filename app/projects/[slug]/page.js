@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import { site } from "../../../content/site";
-import { readSections } from "../../../lib/markdown";
+import { projectProps } from "../../../lib/detailProps";
 import ProjectDetail from "../../../components/ProjectDetail";
 
 export const dynamicParams = false;
@@ -17,24 +17,7 @@ export async function generateMetadata({ params }) {
 
 export default async function ProjectPage({ params }) {
   const { slug } = await params;
-  const i = site.pages.findIndex((x) => x.slug === slug);
-  const p = site.pages[i];
-  const md = p && readSections("projects", slug);
-  if (!p || !md) notFound();
-
-  const n = site.pages[i + 1];
-  const next = n
-    ? { href: `/projects/${n.slug}/`, label: site.nextLink.label, title: n.title }
-    : { href: "/projects/", label: site.nextLink.lastLabel, title: site.nextLink.lastTitle, lang: "en" };
-
-  return (
-    <ProjectDetail
-      title={p.title}
-      kind={p.kind}
-      period={p.period}
-      introHtml={md.intro}
-      sections={md.sections}
-      next={next}
-    />
-  );
+  const props = projectProps(slug);
+  if (!props) notFound();
+  return <ProjectDetail {...props} />;
 }
