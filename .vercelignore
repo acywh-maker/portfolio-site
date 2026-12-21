@@ -1,0 +1,11 @@
+# Vercel에 올릴 때 빼는 것 (사이트를 만드는 데 필요 없는 파일)
+# .gitignore와 같은 기준이에요. .tmp/ 에는 시안·영상 원본이 있어서 크기가 커요.
+node_modules
+.next
+out
+.env*
+.tmp
+.judgment-log/
+.claude/
+HANDOFF.md
+prompts/판단로그_설치.md
