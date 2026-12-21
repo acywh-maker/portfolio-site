@@ -84,10 +84,9 @@ export const site = {
     ],
     // nowrap 은 줄이 바뀌지 않게 붙여 두는 글이에요.
     aboutList: [
-      { term: "수상", text: "멋쟁이사자처럼 AI 바이브톤 대상" },
       { term: "블로그", text: "네이버, 티스토리 운영" },
       { term: "제작", text: "CapCut, Midjourney, Figma" },
-      { term: "기획과 글", text: "Notion, 구글 설문" },
+      { term: "기획과 글", text: "미션캠프 콘텐츠 마케팅 수료(글쓰기, 카피라이팅, 상세페이지 작성)" },
       { term: "AI", text: "Claude, Claude Code" },
     ],
     // 맨 아래 핑크 화면
