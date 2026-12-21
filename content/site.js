@@ -100,11 +100,11 @@ export const site = {
     timeline: [
       {
         date: "2026.12",
-        lead: "콘텐츠 마케터를 준비하고 있어요.",
-        text: "AI 네이티브 커리어 캠프에서 문제를 고르고, 근거를 찾고, AI와 함께 서비스를 끝까지 만들어 보는 연습을 하고 있어요.",
+        lead: "작업물로 먼저 인사합니다.",
+        text: "AI 네이티브 커리어 캠프에서 문제를 고르고, 근거를 찾고, AI와 함께 서비스를 끝까지 만들고 업데이트 중입니다.",
       },
-      { date: "2026.11", image: "/img/c-napda.webp", title: "냅다 NAPDA", period: "2026.11.11–12.01", kind: "캠프 2차, 팀 프로젝트", text: "마케터를 맡아 리서치, 계정, 썸네일, 프로모션을 준비했어요." },
-      { date: "2026.10", image: "/img/c-wangyeol.webp", title: "완결각", period: "2026.10.28–11.02", kind: "캠프 1차, 개인 프로젝트", text: "기획, 카피, 화면 방향을 정했어요. 개발은 AI에 맡겼어요." },
+      { date: "2026.11", image: "/img/c-napda.webp", title: "냅다 NAPDA", period: "2026.11.11–12.01", kind: "캠프 2차, 팀 프로젝트", text: "마케터를 맡아 문제 범위를 좁히고, 계정·썸네일·프로모션을 만들었어요." },
+      { date: "2026.10", image: "/img/c-wangyeol.webp", title: "완결각", period: "2026.10.28–11.02", kind: "캠프 1차, 개인 프로젝트", text: "기획·카피·화면을 설계하고, Claude Code로 직접 구현했어요." },
       { date: "2026.09", image: "/img/c-naru.webp", title: "나루", slug: "naru", period: "2026.09.03", kind: "멋쟁이사자처럼 AI 바이브톤, 5인", text: "처음 아이디어를 제안하고, 문제 재정의와 서비스 컨셉, 화면을 설계했어요.", award: "대상" },
       { date: "2025.12", image: "/img/c-reading.webp", title: "픽처북아지트 리딩 해빗", period: "2025.12.30–2026.02.06", kind: "웅진씽크빅 콘텐츠 마케팅 서포터즈, 2인", text: "프로젝트를 이끌며 타깃을 조사하고 릴스를 기획, 제작했어요." },
       { date: "2025.04", image: "/img/c-lion-t.webp", title: "멋쟁이사자처럼 부트캠프", period: "2025.04.22–05.16", kind: "기업 과제, 5인", text: "메일과 문자 자동화를 맡아, 누구에게 언제 무엇을 보낼지 설계했어요." },
@@ -250,7 +250,7 @@ export const site = {
       kind: "1차 · 개인 프로젝트",
       period: "2026.10.28 – 11.02",
       summary: "저장만 하고 안 보는 자료를 웹소설처럼 하루 한 화씩 연재해 주는 습관 서비스",
-      role: "기획 · 카피 · 화면 방향 (개발은 AI에 위임)",
+      role: "기획 · 카피 · 화면 설계, Claude Code로 직접 구현",
       tools: "Claude Code · Notion",
     },
     {
