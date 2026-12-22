@@ -20,12 +20,21 @@ export default function DateRoller() {
         is[i].style.transform = "translateY(-" + n + "em)";
       });
     };
+    // 하위 페이지의 '프로젝트 목록'(#list)으로 왔을 때: 페이지 스타일이 늦게 붙어서 브라우저가 엉뚱한 곳에 멈춰요.
+    // 스타일이 붙은 뒤에 그 칸으로 한 번 더 옮겨요.
+    const t = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    const jump = () => t && t.scrollIntoView({ behavior: "instant", block: "start" });
+    if (t) {
+      requestAnimationFrame(() => requestAnimationFrame(jump));
+      if (document.readyState !== "complete") addEventListener("load", jump, { once: true });
+    }
     go();
     addEventListener("scroll", go, { passive: true });
     addEventListener("resize", go);
     return () => {
       removeEventListener("scroll", go);
       removeEventListener("resize", go);
+      removeEventListener("load", jump);
     };
   }, []);
   return null;

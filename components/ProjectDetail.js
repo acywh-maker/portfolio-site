@@ -94,7 +94,7 @@ export default function ProjectDetail({ title, meta = [], introHtml, intro, imag
             </div>
           </div>
         </article>
-        <Link className="bk" href="/projects/">
+        <Link className="bk" href="/projects/#list">
           <Back />
           {L.back}
         </Link>

@@ -124,9 +124,9 @@ export default function ProjectsPage() {
             ))}
           </div>
         </div>
-        {page.groups.map((g) => (
+        {page.groups.map((g, gi) => (
           <Fragment key={g.title}>
-            <div className="gh">
+            <div className="gh" id={gi === 0 ? "list" : undefined}>
               <h2>{g.title}</h2>
               {g.note && <p>{g.note}</p>}
             </div>
