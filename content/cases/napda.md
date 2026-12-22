@@ -68,4 +68,3 @@
 - 서비스: [napda.vercel.app](https://napda.vercel.app)
 - GitHub: [muzuksazo/nepda.official](https://github.com/muzuksazo/nepda.official)
 - README: [사이트에서 보기](/projects/napda/readme/)
-- 발표 자료 · 시연 영상: `[확인 필요]`

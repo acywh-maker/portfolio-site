@@ -55,7 +55,7 @@ export const site = {
         title: "최종 프로젝트",
         big: true, x: 190, y: 24, w: 30,
         placeholder: "준비 중",
-        text: "완결각 3주 그로스 실험. 숏폼과 크리에이터 협업으로 실제 사용자를 모으고 숫자로 확인해요.",
+        text: "AI 직원과 만드는 맞춤 지원 자동화를 구상 중이에요. 직접 만든 Job담아를 실제 지원까지 연결해 보려고 해요.",
       },
     ],
     skillsTitle: "잘하는 일",
@@ -179,7 +179,7 @@ export const site = {
 
   // 하위 페이지가 없는 카드
   extraCards: {
-    final: { title: "최종 프로젝트", kind: "4차, 준비 중", image: "/img/c-final.webp", alt: "3주 달력이 그려진 종이", light: true, summary: "완결각 3주 그로스 실험. 숏폼과 크리에이터 협업으로 실제 사용자를 모으고 숫자로 확인해요." },
+    final: { title: "최종 프로젝트", kind: "4차, 준비 중", image: "/img/c-final.webp", alt: "3주 달력이 그려진 종이", light: true, summary: "AI 직원과 만드는 맞춤 지원 자동화를 구상 중이에요. 직접 만든 Job담아를 실제 지원까지 연결해 보려고 해요." },
   },
 
   // 하위 페이지 맨 아래 큰 링크
